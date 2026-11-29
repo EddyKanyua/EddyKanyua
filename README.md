@@ -1,19 +1,10 @@
-I'm Eddy Kanyua
-Full-stack developer in Nairobi, Kenya specializing in React, Node.js and MongoDB(MERN).
-Currently expanding expertise in scalable backend architecture and pursing a degree.
-I’m looking to collaborate on projects, contracts and long-term software development.
-📫 How to reach me: devveddy0@gmail.com
-<!--
-**EddyKanyua/EddyKanyua** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hi there, I'm Eddy Kanyua 👋
 
-Here are some ideas to get you started:
+**Full-Stack Software Developer** based in Nairobi, Kenya, specializing in the **MERN stack** and modern TypeScript ecosystems. Currently pursuing my BSc in Information Technology, I focus on building scalable backend architectures, responsive web applications, and clean developer experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 **Currently building and learing software** 
+- 💻 **Core Stack:** React, TypeScript, Node.js, Express, MongoDB, Tailwind CSS, Vite
+- 🤝 **Open to:** Software engineering roles, freelance contracts, and open-source collaboration
+- 🌐 **Portfolio:** [devveddy.vercel.app](https://devveddy.vercel.app)
+- 📫 **Reach me:** [devveddy0@gmail.com](mailto:devveddy0@gmail.com)
+
